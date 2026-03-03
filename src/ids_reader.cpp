@@ -9,29 +9,25 @@ using namespace pugi;
 
 namespace IDS {
 
-static std::string resolvePath(const std::string& pathStr) {
-    if (pathStr.empty()) return pathStr;
+    namespace fs = std::filesystem;
 
-    std::string p = pathStr;
+    std::string resolvePath(const std::string& inputPath) {
+        try {
+            fs::path p(inputPath);
 
-    // Expand ~ to home directory
-    if (p.size() >= 1 && p[0] == '~') {
-        const char* home = std::getenv("HOME");
-        if (home) {
-            if (p.size() == 1) {
-                p = std::string(home);
-            } else if (p[1] == '/') {
-                p = std::string(home) + p.substr(1);
-            }
+            // weakly_canonical creates an absolute path and resolves ".", "..", and symlinks.
+            // Unlike canonical(), it does NOT throw an error if the file doesn't exist yet.
+            fs::path resolved = fs::weakly_canonical(p);
+
+            // Return as a standard string.
+            // Note: On Windows this uses '\'. If you want '/' everywhere, use resolved.generic_string()
+            return resolved.string();
+
+        } catch (const fs::filesystem_error& e) {
+            std::cerr << "Filesystem error: " << e.what() << '\n';
+            return "";
         }
     }
-
-    try {
-        return std::filesystem::absolute(std::filesystem::path(p)).string();
-    } catch (...) {
-        return p;
-    }
-}
 
 IDSValue IDSReader::parseIDSValue(const xml_node& node) {
     IDSValue value;
