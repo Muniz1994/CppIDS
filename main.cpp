@@ -75,7 +75,7 @@ int main(int argc, char *argv[]) {
         std::cout << "=== IDS Reader and Writer Test with Enhanced Logging ===" << std::endl;
         
         // Read the test IDS file
-        std::string inputPath = (argc > 1) ? argv[1] : "test-files/IDS_requesitos_ifc_.ids";
+        std::string inputPath = (argc > 1) ? argv[1] : "../test-files/IDS_requesitos_ifc_.ids";
         std::cout << "\nReading IDS file: " << inputPath << std::endl;
         std::cout << std::string(80, '-') << std::endl;
         
@@ -87,7 +87,7 @@ int main(int argc, char *argv[]) {
         printIDSDocument(document);
         
         // Write it back to a new file
-        std::string outputPath = "test-files/IDS_output.ids";
+        std::string outputPath = "../test-files/IDS_output.ids";
         std::cout << "\n\nWriting IDS file: " << outputPath << std::endl;
         std::cout << std::string(80, '-') << std::endl;
         
