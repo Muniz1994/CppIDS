@@ -1,6 +1,0 @@
-# ninja log v7
-0	989	1772536110064099279	CMakeFiles/CppIDS.dir/main.cpp.o	e1f32a0f73c31945
-1	1056	1772536110066360075	CMakeFiles/CppIDS.dir/src/ids_writer.cpp.o	8ae57ae45de11170
-1	1410	1772536110065099282	CMakeFiles/CppIDS.dir/src/ids_reader.cpp.o	ee220b0e3ca0d984
-1	1593	1772536110066472965	CMakeFiles/CppIDS.dir/src/ids_logger.cpp.o	f65634ee38c3f09a
-1593	1674	1772536111657103874	CppIDS	486ccd8fcff6e537
