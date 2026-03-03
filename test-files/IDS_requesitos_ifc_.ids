@@ -1,0 +1,93 @@
+<ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+    <info>
+        <title>IDS_requesitos_ifc_</title>
+        <version>1.0</version>
+    </info>
+    <specifications>
+        <specification name="Coordenadas" ifcVersion="IFC4 IFC4X3_ADD2" description="" instructions="">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCMAPCONVERSION</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>Eastings</simpleValue>
+                    </name>
+                </attribute>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>Northings</simpleValue>
+                    </name>
+                </attribute>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>OrthogonalHeight</simpleValue>
+                    </name>
+                </attribute>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>Scale</simpleValue>
+                    </name>
+                    <value>
+                        <simpleValue>1</simpleValue>
+                    </value>
+                </attribute>
+            </requirements>
+        </specification>
+        <specification name="Sistema" ifcVersion="IFC4 IFC4X3_ADD2" description="" instructions="">
+            <applicability minOccurs="1" maxOccurs="unbounded">
+                <entity>
+                    <name>
+                        <simpleValue>IFCPROJECTEDCRS</simpleValue>
+                    </name>
+                </entity>
+            </applicability>
+            <requirements>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>MapProjection</simpleValue>
+                    </name>
+                    <value>
+                        <simpleValue>Transversa de Mercator</simpleValue>
+                    </value>
+                </attribute>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>VerticalDatum</simpleValue>
+                    </name>
+                    <value>
+                        <simpleValue>Cascais Helmert 1938</simpleValue>
+                    </value>
+                </attribute>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>MapZone</simpleValue>
+                    </name>
+                    <value>
+                        <simpleValue>06</simpleValue>
+                    </value>
+                </attribute>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>MapUnit</simpleValue>
+                    </name>
+                    <value>
+                        <simpleValue>Metros</simpleValue>
+                    </value>
+                </attribute>
+                <attribute cardinality="required">
+                    <name>
+                        <simpleValue>Name</simpleValue>
+                    </name>
+                    <value>
+                        <simpleValue>PT-TM06/ETRS89: EPSG=3763</simpleValue>
+                    </value>
+                </attribute>
+            </requirements>
+        </specification>
+    </specifications>
+</ids>

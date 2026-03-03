@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/brunom/Documents/Github/CppIDS/build",
+  "command": "/usr/bin/clang++ -I/home/brunom/Documents/Github/CppIDS/include -g -std=gnu++20 -o CMakeFiles/CppIDS.dir/main.cpp.o -c /home/brunom/Documents/Github/CppIDS/main.cpp",
+  "file": "/home/brunom/Documents/Github/CppIDS/main.cpp",
+  "output": "/home/brunom/Documents/Github/CppIDS/build/CMakeFiles/CppIDS.dir/main.cpp.o"
+},
+{
+  "directory": "/home/brunom/Documents/Github/CppIDS/build",
+  "command": "/usr/bin/clang++ -I/home/brunom/Documents/Github/CppIDS/include -g -std=gnu++20 -o CMakeFiles/CppIDS.dir/src/ids_reader.cpp.o -c /home/brunom/Documents/Github/CppIDS/src/ids_reader.cpp",
+  "file": "/home/brunom/Documents/Github/CppIDS/src/ids_reader.cpp",
+  "output": "/home/brunom/Documents/Github/CppIDS/build/CMakeFiles/CppIDS.dir/src/ids_reader.cpp.o"
+},
+{
+  "directory": "/home/brunom/Documents/Github/CppIDS/build",
+  "command": "/usr/bin/clang++ -I/home/brunom/Documents/Github/CppIDS/include -g -std=gnu++20 -o CMakeFiles/CppIDS.dir/src/ids_writer.cpp.o -c /home/brunom/Documents/Github/CppIDS/src/ids_writer.cpp",
+  "file": "/home/brunom/Documents/Github/CppIDS/src/ids_writer.cpp",
+  "output": "/home/brunom/Documents/Github/CppIDS/build/CMakeFiles/CppIDS.dir/src/ids_writer.cpp.o"
+},
+{
+  "directory": "/home/brunom/Documents/Github/CppIDS/build",
+  "command": "/usr/bin/clang++ -I/home/brunom/Documents/Github/CppIDS/include -g -std=gnu++20 -o CMakeFiles/CppIDS.dir/src/ids_logger.cpp.o -c /home/brunom/Documents/Github/CppIDS/src/ids_logger.cpp",
+  "file": "/home/brunom/Documents/Github/CppIDS/src/ids_logger.cpp",
+  "output": "/home/brunom/Documents/Github/CppIDS/build/CMakeFiles/CppIDS.dir/src/ids_logger.cpp.o"
+}
+]

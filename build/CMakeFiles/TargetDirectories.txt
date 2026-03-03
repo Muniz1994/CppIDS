@@ -1,0 +1,3 @@
+/home/brunom/Documents/Github/CppIDS/build/CMakeFiles/CppIDS.dir
+/home/brunom/Documents/Github/CppIDS/build/CMakeFiles/edit_cache.dir
+/home/brunom/Documents/Github/CppIDS/build/CMakeFiles/rebuild_cache.dir

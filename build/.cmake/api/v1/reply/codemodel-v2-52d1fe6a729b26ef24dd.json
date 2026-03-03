@@ -1,0 +1,96 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "pugixml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pugixml-Debug-e867143311285dc7e320.json",
+					"name" : "pugixml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pugixml::pugixml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pugixml__pugixml-Debug-de8065ce0ae58c3c6d14.json",
+					"name" : "pugixml::pugixml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pugixml::shared::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pugixml__shared-Debug-6e50694b1ef2da568867.json",
+					"name" : "pugixml::shared",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-9ad1a58d4644cf6543fa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CppIDS",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "CppIDS::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-CppIDS-Debug-4704e1064f81d6c2bce4.json",
+					"name" : "CppIDS",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/brunom/Documents/Github/CppIDS/build",
+		"source" : "/home/brunom/Documents/Github/CppIDS"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}
